@@ -2,13 +2,13 @@
 
 ## 📘 Descrição Geral
 Este trabalho tem como objetivo desenvolver uma **ULA de 32 bits** no **Logisim Evolution**, capaz de realizar operações aritméticas e lógicas básicas.  
-A ULA foi projetada para receber dois operandos de 16 bits (`A` e `B`) e um sinal de controle (`AluOp`) que define qual operação será executada.
+A ULA foi projetada para receber dois operandos de 32 bits (`A` e `B`) e um sinal de controle de 4 bits (`AluOP`) que define qual operação será executada.
 
 ---
 
 ## ⚙️ Funcionalidades Implementadas
 
-| **AluOp** | **Mnemônico** | **Resultado** | **Descrição** |
+| **AluOP** | **Mnemônico** | **Resultado** | **Descrição** |
 |:----------:|:--------------|:---------------|:---------------|
 | `0000` | `add` | A + B | Addition |
 | `0010` | `sub` | A - B | Subtraction |
@@ -25,11 +25,11 @@ A ULA foi projetada para receber dois operandos de 16 bits (`A` e `B`) e um sina
 - **Entradas:**
   - `A` (32 bits)
   - `B` (32 bits)
-  - `AluOp` (4 bits)
+  - `AluOP` (4 bits)
 
 - **Saída:**
-  - `Result` (32 bits)
-  - `Zero` (1 bit) – indica se o resultado é igual a zero
+  - `RESULTED` (32 bits), resultado da operação
+  - `tudo_zer_cont` e `tudo_zer_logic` (1 bit cada), saídas de indicação de zero
 
 ---
 
@@ -46,5 +46,5 @@ A ULA foi projetada para receber dois operandos de 16 bits (`A` e `B`) e um sina
 
 ---
 
-## 📂 Estrutura de Arquivos
+O [arquivo do circuito](trabalho_logica.circ) abre no circuito principal `ULA`.
 

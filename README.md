@@ -1,31 +1,16 @@
-# 💡 Lógica Digital - Trabalhos em Logisim Evolution
+# Lógica Digital
 
-Repositório destinado aos trabalhos desenvolvidos na disciplina de **Lógica Digital**, utilizando o software **Logisim Evolution**.
+Trabalhos da disciplina de Lógica Digital em Ciência da Computação.
 
----
+| Trabalho | Conteúdo |
+| --- | --- |
+| [1. Unidade Lógica e Aritmética](trabalho1_ula/) | Circuito de 32 bits com operações aritméticas e lógicas |
+| [2. Máquina de estados para lanternas automotivas](trabalho2_fsm/) | Documentação das entradas, saídas e estados do controle das setas |
 
-## 📘 Estrutura
+## Simular a ULA
 
-- `trabalho1_fsm_lanterna/` → Projeto de **FSM (Máquina de Estados Finitos)** para controle de uma lanterna automotiva.
-- `trabalho2_ula/` → Projeto de **ULA (Unidade Lógica e Aritmética)** com operações aritméticas e lógicas básicas.
+Abra [`trabalho_logica.circ`](trabalho1_ula/trabalho_logica.circ) no Logisim Evolution 3.9.0, versão registrada no arquivo. Para testar a soma, defina `A = 5`, `B = 3` e `AluOp = 0000`. O resultado esperado é `Result = 8` e `Zero = 0`.
 
-Cada pasta contém:
-- O arquivo `.circ` do Logisim Evolution  
-- O relatório técnico em `.pdf`  
-- Um `README.md` explicativo
+O [guia da ULA](trabalho1_ula/README.md) lista as operações. O [guia da máquina de estados](trabalho2_fsm/README.md) inclui os créditos dos autores.
 
----
-
-## 🧩 Ferramenta Utilizada
-- **Logisim Evolution** – Simulador digital de circuitos lógicos
-  - Versão utilizada: 3.8.0 (ou a que você usou)
-  - Download: [https://github.com/reds-heig/logisim-evolution](https://github.com/reds-heig/logisim-evolution)
-
----
-
-## 👨‍💻 Autor
-**João Pedro Zagonel**
-
-📅 *Disciplina:* Lógica Digital  
-🏫 *Curso:* Ciência da Computação
-
+**Autor do repositório:** João Pedro Zagonel.

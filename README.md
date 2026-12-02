@@ -9,7 +9,7 @@ Trabalhos da disciplina de Lógica Digital em Ciência da Computação.
 
 ## Simular a ULA
 
-Abra [`trabalho_logica.circ`](trabalho1_ula/trabalho_logica.circ) no Logisim Evolution 3.9.0, versão registrada no arquivo. Para testar a soma, defina `A = 5`, `B = 3` e `AluOp = 0000`. O resultado esperado é `Result = 8` e `Zero = 0`.
+Abra [`trabalho_logica.circ`](trabalho1_ula/trabalho_logica.circ) no Logisim Evolution 3.9.0, versão registrada no arquivo. Para testar a soma, defina `A = 5`, `B = 3` e `AluOP = 0000` no circuito principal `ULA`. O resultado esperado no pino de 32 bits `RESULTED` é `8`.
 
 O [guia da ULA](trabalho1_ula/README.md) lista as operações. O [guia da máquina de estados](trabalho2_fsm/README.md) inclui os créditos dos autores.
 

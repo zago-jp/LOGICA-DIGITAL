@@ -1,0 +1,20 @@
+name: Vetores da ULA
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: |
+          cd trabalho1_ula
+          curl -fsSL --retry 2 https://github.com/logisim-evolution/logisim-evolution/releases/download/v3.9.0/logisim-evolution-3.9.0-all.jar -o "$RUNNER_TEMP/logisim.jar"
+          set -o pipefail
+          timeout 90s xvfb-run -a java -jar "$RUNNER_TEMP/logisim.jar" --test-vector ULA vetores.txt trabalho_logica.circ 2>&1 | tee "$RUNNER_TEMP/ula.log"
+          grep -Ei 'passed: *10.*failed: *0' "$RUNNER_TEMP/ula.log"

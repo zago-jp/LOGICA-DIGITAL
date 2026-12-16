@@ -48,3 +48,6 @@ A ULA foi projetada para receber dois operandos de 32 bits (`A` e `B`) e um sina
 
 O [arquivo do circuito](trabalho_logica.circ) abre no circuito principal `ULA`.
 
+## Verificação com sinal
+
+Na pasta trabalho1_ula, use `java -jar logisim-evolution-3.9.0-all.jar --test-vector ULA vetores.txt trabalho_logica.circ`. A tabela verifica duas operações de controle e oito comparações de inteiros em complemento de dois. O menor inteiro de 32 bits deve ser menor que 1. A subtração de 1 desse valor produz 0x7fffffff por overflow, portanto observar apenas o sinal da diferença é insuficiente.
